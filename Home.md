@@ -41,10 +41,5 @@ within an players turn they can either play an word, exchange letters, or pass o
 8 points: J ×1, X ×1
 10 points: Q ×1, Z ×1
 
-Classes:
-ScrabbleManager
-ScrabbleLetter
-LetterPointDistrobution
-Player
-Main
-AlphabetFactory
+This list is an basic set of rules in which the game of Scrabble is based upon. 
+
