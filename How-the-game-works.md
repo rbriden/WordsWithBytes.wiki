@@ -10,5 +10,6 @@
 * Player 1 starts their turn by playing the first word of the game, but this first word must cover the center square(star)
 * Then Player 2 must play a word, pass, or exchange words
 * This same loop continues until either the last letter is player or one of the players forfeits.
+
 # End-Game
 * A winner is decided by who has the most points
