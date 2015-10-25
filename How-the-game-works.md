@@ -13,3 +13,6 @@
 
 # End-Game
 * A winner is decided by who has the most points
+
+# Rules-Regulations
+* When placing tiles on the board the player must only place the letters horizontally and vertically, Not diagonally
